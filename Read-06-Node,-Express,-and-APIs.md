@@ -1,0 +1,5 @@
+This was a very interesting read, Node.js is a javascript runtime built on chromes V8 JavaScript engine it's asynchronous and uses an event-driven, non-blocking I/O model that makes it lightweight and efficient. It also runs in a couple other browsers called opera and Vivaldi. I've never heard of them but here are links to check them out [opera](https://www.opera.com/) , [Vivaldi](https://vivaldi.com/) 
+
+You can check node on your system by typing node -v to get the version that's on your computer. Node has excellent support for ES6. Node comes with a package manager called npm that we use to install some of our new files. To install the package locally we will type npm init -y.
+
+Node is used for anything from javascript files and dependencies and static assets, tests, code linting and style checking literally a jack of all trades.
