@@ -1,0 +1,1 @@
+From a Silicon Valley article the headline says Silicon Valley’s gender gap is the result of computer-game marketing 20 years ago. It was an interesting article. That talked about the percentage gap that men hold above women. And due to the rising of employees in this field have that gap narrowed down would show that we are trying culturally to make a difference.
